@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "tierlistmaps",
+  "packageName": "@toolsdk-remote/tierlistmaps",
+  "description": "Makes tier lists, 2x2 and positioning maps, alignment charts, Venn diagrams and maps of countries with real logos, then returns an edit link where the person drags items into place and downloads a PNG. Hosted, free, no authentication.",
+  "url": "https://github.com/walidboulanouar/tierlistmaps-mcp",
+  "readme": "https://github.com/walidboulanouar/tierlistmaps-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://tierlistmaps.com/app-512.png",
+  "author": "AY Automate",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tierlistmaps.com/mcp"
+    }
+  ]
+}
